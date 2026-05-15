@@ -1,0 +1,15 @@
+{
+  "id": "clear-tech",
+  "name": "清透科技",
+  "description": "轻边框、浅底色和清晰标题，适合 AI 工具、产品体验、教程。",
+  "previewColor": "#2f5f9f",
+  "useCase": "AI 工具、产品体验、教程",
+  "defaultPaletteId": "ink-blue",
+  "palettes": [
+    { "id": "ink-blue", "name": "墨蓝", "accent": "#2f5f9f", "accentSoft": "#edf4ff", "text": "#26313d", "border": "#c9d9ef", "background": "#ffffff" },
+    { "id": "cyan", "name": "青蓝", "accent": "#127c8c", "accentSoft": "#eaf8fa", "text": "#223437", "border": "#bde5ea", "background": "#ffffff" },
+    { "id": "violet", "name": "灰紫", "accent": "#6655a3", "accentSoft": "#f3f1fb", "text": "#2f2d3a", "border": "#d8d1f0", "background": "#ffffff" },
+    { "id": "graphite", "name": "石墨", "accent": "#252a31", "accentSoft": "#f3f5f7", "text": "#262b31", "border": "#d7dde5", "background": "#ffffff" }
+  ],
+  "css": "#nice { margin: 0; padding: 0 12px; background: {{background}}; color: {{text}}; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif; font-size: 16px; line-height: 1.75; letter-spacing: 0; word-break: break-word; overflow-wrap: break-word; } #nice h1 { margin: 28px 0 18px; padding: 0 0 14px; border-bottom: 2px solid {{accent}}; color: {{text}}; font-size: 24px; line-height: 1.45; font-weight: 800; text-align: left; } #nice h2 { margin: 30px 0 16px; padding: 0; border: 1px solid {{border}}; background: {{accentSoft}}; } #nice h2 .content { display: block; padding: 10px 12px; border-left: 5px solid {{accent}}; color: {{text}}; font-size: 18px; line-height: 1.5; font-weight: 800; } #nice h3 { margin: 22px 0 10px; color: {{accent}}; font-size: 16px; font-weight: 800; } #nice p { margin: 0; padding: 8px 0; color: {{text}}; font-size: 15px; line-height: 1.85; text-align: left; } #nice strong { color: {{accent}}; font-weight: 800; } #nice a { color: {{accent}}; font-weight: 700; text-decoration: none; border-bottom: 1px solid {{border}}; } #nice blockquote { margin: 14px 0; padding: 12px 14px; border-left: 4px solid {{accent}}; background: {{accentSoft}}; color: {{text}}; } #nice ul, #nice ol { margin: 10px 0; padding-left: 26px; color: {{text}}; } #nice li { margin: 6px 0; font-size: 15px; line-height: 1.8; } #nice figure { margin: 16px 0; text-align: center; } #nice img { display: block; margin: 0 auto; max-width: 100%; height: auto; border: 1px solid {{border}}; border-radius: 4px; } #nice figcaption { margin-top: 6px; color: #8a94a3; font-size: 13px; line-height: 1.5; text-align: center; } #nice table { width: 100%; margin: 14px 0; border-collapse: collapse; font-size: 14px; } #nice th { padding: 8px; border: 1px solid {{border}}; background: {{accentSoft}}; color: {{text}}; } #nice td { padding: 8px; border: 1px solid {{border}}; } #nice code { padding: 2px 5px; border-radius: 3px; background: {{accentSoft}}; color: {{accent}}; font-size: 13px; } #nice pre { margin: 14px 0; padding: 12px; border: 1px solid {{border}}; background: #fbfdff; overflow-x: auto; } #nice pre code { padding: 0; background: transparent; color: {{text}}; } #nice hr { margin: 24px 0; border: 0; border-top: 1px dashed {{border}}; }"
+}

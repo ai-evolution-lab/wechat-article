@@ -1,0 +1,15 @@
+{
+  "id": "green-card",
+  "name": "绿意卡片",
+  "description": "轻卡片层次，适合资料整理、步骤说明、长文导读。",
+  "previewColor": "#2f7d63",
+  "useCase": "资料整理、步骤说明、长文导读",
+  "defaultPaletteId": "bamboo",
+  "palettes": [
+    { "id": "bamboo", "name": "竹青", "accent": "#2f7d63", "accentSoft": "#edf8f3", "text": "#26352f", "border": "#c8e4d8", "background": "#ffffff" },
+    { "id": "sky", "name": "天青", "accent": "#357c9c", "accentSoft": "#eef8fb", "text": "#26343a", "border": "#c8e2ea", "background": "#ffffff" },
+    { "id": "clay", "name": "陶土", "accent": "#9a5b3d", "accentSoft": "#fbf3ef", "text": "#3a2f29", "border": "#ead3c7", "background": "#ffffff" },
+    { "id": "mulberry", "name": "桑葚", "accent": "#7c4f70", "accentSoft": "#f8f1f6", "text": "#382e36", "border": "#e3cde0", "background": "#ffffff" }
+  ],
+  "css": "#nice { margin: 0; padding: 0 12px; background: {{background}}; color: {{text}}; font-family: -apple-system, BlinkMacSystemFont, 'Microsoft YaHei', sans-serif; font-size: 16px; line-height: 1.75; word-break: break-word; overflow-wrap: break-word; } #nice h1 { margin: 28px 0 18px; padding: 14px 16px; border: 1px solid {{border}}; background: {{accentSoft}}; color: {{text}}; font-size: 24px; line-height: 1.45; font-weight: 800; text-align: left; } #nice h2 { margin: 30px 0 16px; padding: 0; background: {{accentSoft}}; border: 1px solid {{border}}; border-radius: 6px; } #nice h2 .content { display: block; padding: 10px 12px; color: {{accent}}; font-size: 18px; line-height: 1.5; font-weight: 800; } #nice h3 { margin: 22px 0 10px; color: {{accent}}; font-size: 16px; font-weight: 800; } #nice p { margin: 0; padding: 8px 0; color: {{text}}; font-size: 15px; line-height: 1.85; text-align: left; } #nice strong { color: {{accent}}; font-weight: 800; } #nice a { color: {{accent}}; font-weight: 700; text-decoration: none; } #nice blockquote { margin: 14px 0; padding: 12px 14px; border: 1px solid {{border}}; border-radius: 6px; background: {{accentSoft}}; color: {{text}}; } #nice ul, #nice ol { margin: 10px 0; padding: 12px 14px 12px 30px; border: 1px solid {{border}}; border-radius: 6px; background: {{accentSoft}}; color: {{text}}; } #nice li { margin: 6px 0; font-size: 15px; line-height: 1.8; } #nice figure { margin: 16px 0; text-align: center; } #nice img { display: block; margin: 0 auto; max-width: 100%; height: auto; border-radius: 6px; } #nice figcaption { margin-top: 6px; color: #7d8a84; font-size: 13px; line-height: 1.5; text-align: center; } #nice table { width: 100%; margin: 14px 0; border-collapse: collapse; font-size: 14px; } #nice th { padding: 8px; border: 1px solid {{border}}; background: {{accentSoft}}; color: {{accent}}; } #nice td { padding: 8px; border: 1px solid {{border}}; } #nice code { padding: 2px 5px; border-radius: 3px; background: {{accentSoft}}; color: {{accent}}; font-size: 13px; } #nice pre { margin: 14px 0; padding: 12px; border-radius: 6px; background: {{accentSoft}}; overflow-x: auto; } #nice pre code { padding: 0; background: transparent; color: {{text}}; } #nice hr { margin: 24px 0; border: 0; border-top: 1px dashed {{border}}; }"
+}
